@@ -1,0 +1,37 @@
+{
+  "allatmenhely": [
+    {
+      "allatNeve": "Bodri",
+      "eletkor": 3,
+      "orokbefogadhato": true,
+      "allatfaj": "Kutya",
+      "oltott": true,
+      "id": "YnRSumByj5I"
+    },
+    {
+      "allatNeve": "Cirmi",
+      "eletkor": 1,
+      "orokbefogadhato": true,
+      "allatfaj": "Macska",
+      "oltott": true,
+      "id": "zwpBHAkunX0"
+    },
+    {
+      "allatNeve": "Rex",
+      "eletkor": 7,
+      "orokbefogadhato": false,
+      "allatfaj": "Kutya",
+      "oltott": true,
+      "id": "LiwE_rMkck8"
+    },
+    {
+      "allatNeve": "Mici",
+      "eletkor": 4,
+      "orokbefogadhato": false,
+      "allatfaj": "Macska",
+      "oltott": false,
+      "id": "4HksYIaVepg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
